@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">小雪弹琴</string>
+    <string name="accessibility_service_description">小雪弹琴仅使用无障碍服务在游戏乐器界面模拟琴键点击与长按延音、识别琴键坐标以及监听音量键急停，不收集任何个人数据。</string>
+</resources>
